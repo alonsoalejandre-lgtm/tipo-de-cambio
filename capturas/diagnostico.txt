@@ -5,11 +5,7 @@ url final: https://www.bbva.mx/personas/informacion-financiera-al-dia.html
 - marco https://bbvabancomer.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.bbva.mx | 0 letras | 
 
 == Banregio ==
-url final: https://www.banregio.com/divisas.php
-- marco https://www.banregio.com/divisas.php | 4354 letras | Dólar Euro Compra $18.40 Compra $20.70 Venta $20.40 Venta $22.30 * Precios exclusivos Banca Electrónica * Información sujeta a cambio sin previo aviso Convertidor de Moneda Quiero comprar Quiero vende
-- marco https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LedRgkUAAAAAB_x4gjgLGx5CUvkzNUDaoK56qEM&co=aHR0cHM6Ly93d3cuYmFucmVn | 68 letras | Se requiere la verificación de reCAPTCHA.. No soy un robot reCAPTCHA
+url final: https://www.banregio.com/divisas
+- marco https://www.banregio.com/divisas | 4073 letras | Dólar, euro y metales preciosos. Tipos de cambio y divisas disponibles DIVISA TIPO PRECIO MXN Dólar USD Compra $18.40 Dólar USD Venta $20.40 Euro EUR Compra $20.70 Euro EUR Venta $22.30 Convertidor de
 - marco about:blank | 0 letras | 
-- marco about:blank | 0 letras | 
-- marco https://service.force.com/embeddedservice/5.0/esw.html?parent=https://www.banregio.com/divisas.php | 0 letras | 
-- marco about:blank | 0 letras | 
-- marco https://www.google.com/recaptcha/api2/bframe?hl=es-419&v=DqDoLJqJmjhqr0vRwNZ2MCHA&k=6LedRgkUAAAAAB_x4gjgLGx5CUvkzNUDaoK5 | 0 letras | 
+- marco https://service.force.com/embeddedservice/5.0/esw.html?parent=https://www.banregio.com/divisas | 0 letras | 
