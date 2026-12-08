@@ -1,11 +1,11 @@
 == BBVA ==
 url final: https://www.bbva.mx/personas/informacion-financiera-al-dia.html
 - marco https://www.bbva.mx/personas/informacion-financiera-al-dia.html | 7309 letras | Dólares Tarjeta de Viajes Tarjeta Básica Tarjeta Nómina Básica Cuenta Express Envíos de dinero Programas de apoyo social Libretón 2.0 Libretón BBVA Libretón Dólares Frontera Maestra Dólares Frontera M
-- marco https://divisas.terraempresas.com.mx/divisasbbva/default.aspx | 651 letras | Dólar (USA) Compra $18.86 Venta $20.30 Euro Compra $19.62 Venta $22.22 Metales Centenario Compra $84,000.00 Venta $101,650.00 Histórico Onza Libertad de Oro Compra $69,800.00 Venta $79,300.00 Históric
+- marco https://divisas.terraempresas.com.mx/divisasbbva/default.aspx | 651 letras | Dólar (USA) Compra $18.98 Venta $20.11 Euro Compra $19.82 Venta $22.12 Metales Centenario Compra $89,500.00 Venta $107,800.00 Histórico Onza Libertad de Oro Compra $70,600.00 Venta $80,400.00 Históric
 - marco https://bbvabancomer.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.bbva.mx | 0 letras | 
 
 == Banregio ==
 url final: https://www.banregio.com/divisas
-- marco https://www.banregio.com/divisas | 4073 letras | Dólar, euro y metales preciosos. Tipos de cambio y divisas disponibles DIVISA TIPO PRECIO MXN Dólar USD Compra $18.40 Dólar USD Venta $20.40 Euro EUR Compra $20.70 Euro EUR Venta $22.30 Convertidor de
+- marco https://www.banregio.com/divisas | 4073 letras | Dólar, euro y metales preciosos. Tipos de cambio y divisas disponibles DIVISA TIPO PRECIO MXN Dólar USD Compra $18.50 Dólar USD Venta $20.50 Euro EUR Compra $20.80 Euro EUR Venta $22.40 Convertidor de
 - marco about:blank | 0 letras | 
 - marco https://service.force.com/embeddedservice/5.0/esw.html?parent=https://www.banregio.com/divisas | 0 letras | 
