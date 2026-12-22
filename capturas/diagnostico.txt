@@ -1,7 +1,7 @@
 == BBVA ==
 url final: https://www.bbva.mx/personas/informacion-financiera-al-dia.html
 - marco https://www.bbva.mx/personas/informacion-financiera-al-dia.html | 7311 letras | Dólares Tarjeta de Viajes Tarjeta Básica Tarjeta Nómina Básica Cuenta Express Envíos de dinero Programas de apoyo social Libretón 2.0 Libretón BBVA Libretón Dólares Frontera Maestra Dólares Frontera M
-- marco https://divisas.terraempresas.com.mx/divisasbbva/default.aspx | 651 letras | Dólar (USA) Compra $19.08 Venta $20.22 Euro Compra $19.59 Venta $21.89 Metales Centenario Compra $84,750.00 Venta $102,600.00 Histórico Onza Libertad de Oro Compra $68,700.00 Venta $78,300.00 Históric
+- marco https://divisas.terraempresas.com.mx/divisasbbva/default.aspx | 651 letras | Dólar (USA) Compra $19.10 Venta $20.24 Euro Compra $19.61 Venta $21.92 Metales Centenario Compra $83,500.00 Venta $101,250.00 Histórico Onza Libertad de Oro Compra $68,100.00 Venta $77,600.00 Históric
 - marco https://bbvabancomer.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.bbva.mx | 0 letras | 
 
 == Banregio ==
