@@ -6,6 +6,6 @@ url final: https://www.bbva.mx/personas/informacion-financiera-al-dia.html
 
 == Banregio ==
 url final: https://www.banregio.com/divisas
-- marco https://www.banregio.com/divisas | 4595 letras | Dólar, euro y metales preciosos. Tipos de cambio y divisas disponibles DIVISA TIPO PRECIO MXN Dólar USD Compra $18.50 Dólar USD Venta $20.50 Euro EUR Compra $20.50 Euro EUR Venta $22.10 Convertidor de
+- marco https://www.banregio.com/divisas | 4586 letras | Dólar, euro y metales preciosos. Tipos de cambio y divisas disponibles DIVISA TIPO PRECIO MXN Dólar USD Compra $18.50 Dólar USD Venta $20.50 Euro EUR Compra $20.50 Euro EUR Venta $22.10 Convertidor de
 - marco about:blank | 0 letras | 
 - marco https://service.force.com/embeddedservice/5.0/esw.html?parent=https://www.banregio.com/divisas | 0 letras | 
